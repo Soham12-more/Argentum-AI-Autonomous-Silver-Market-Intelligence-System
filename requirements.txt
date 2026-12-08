@@ -1,0 +1,7 @@
+pandas
+numpy
+nltk
+yfinance
+flask
+flask-cors
+matplotlib
